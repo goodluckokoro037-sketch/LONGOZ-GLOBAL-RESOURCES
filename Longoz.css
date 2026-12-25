@@ -67,7 +67,7 @@
    width: 100%;
    height: 450px;
    /* background-color: black; */
-   background-image: url(../c170ec42-111e-4677-b595-ffd6016aa930.jfif);
+   background-image: url(./c170ec42-111e-4677-b595-ffd6016aa930.jfif);
    background-position: center ;
    background-size: cover;
 }
@@ -311,7 +311,7 @@ hr{
    background-size: cover;
 }
 .pic .bo2{
-   background-image: url(../05af74fe-6b4d-47cc-92c3-fe4ebb795125.jfif);
+   background-image: url(./05af74fe-6b4d-47cc-92c3-fe4ebb795125.jfif);
       background-position: center;
    background-size: cover;
 }
